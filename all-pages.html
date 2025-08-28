@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Pages - AstroReadings</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .bg-cosmic-gradient {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+    </style>
+</head>
+<body class="bg-cosmic-gradient min-h-screen">
+    <!-- Header -->
+    <header class="bg-white/10 backdrop-blur-md border-b border-white/20 sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-4">
+                    <div class="w-10 h-10 bg-gradient-to-br from-purple-500 to-pink-500 rounded-lg flex items-center justify-center">
+                        <span class="text-white font-bold text-lg">✨</span>
+                    </div>
+                    <h1 class="text-white text-xl font-bold">AstroReadings</h1>
+                </div>
+                
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-white/80 hover:text-white transition-colors">🏠 Home</a>
+                    <a href="catalog.html" class="text-white/80 hover:text-white transition-colors">📚 Catalog</a>
+                    <a href="loyalty.html" class="text-white/80 hover:text-white transition-colors">🎯 Loyalty</a>
+                    <a href="referral.html" class="text-white/80 hover:text-white transition-colors">🔗 Referral</a>
+                    <a href="account.html" class="text-white/80 hover:text-white transition-colors">👤 Account</a>
+                    <a href="all-pages.html" class="text-white font-semibold">📋 All Pages</a>
+                </nav>
+                
+                <div class="flex items-center space-x-4">
+                    <button class="bg-gradient-to-r from-purple-500 to-pink-500 text-white px-6 py-2 rounded-lg hover:from-purple-600 hover:to-pink-600 transition-all duration-200 font-medium">
+                        Get Started
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="py-20 px-4">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-4xl font-bold text-white text-center mb-8">All Pages Playground</h1>
+            <p class="text-white/80 text-center mb-12 text-lg">Explore all the pages of your astrology app. Click any page to navigate and see the full functionality.</p>
+            
+            <div class="space-y-6">
+                <!-- Home Page -->
+                <div class="bg-white/10 backdrop-blur-md rounded-xl p-6 border border-purple-100 flex flex-col md:flex-row md:items-center md:justify-between gap-4 card-hover">
+                    <div>
+                        <div class="text-xl font-semibold text-white mb-2">🏠 Home Page</div>
+                        <div class="text-white/80 text-sm">Landing page with hero section, popular readings, and how it works guide.</div>
+                        <div class="mt-2 text-purple-300 text-xs">
+                            Features: Hero section, Readings showcase, How it works, Call-to-action buttons
+                        </div>
+                    </div>
+                    <a href="index.html" class="mt-4 md:mt-0 bg-gradient-to-r from-purple-500 to-pink-500 text-white px-6 py-2 rounded-full font-medium hover:from-purple-600 hover:to-pink-600 transition-all text-center">
+                        Go to Home
+                    </a>
+                </div>
+
+                <!-- Catalog Page -->
+                <div class="bg-white/10 backdrop-blur-md rounded-xl p-6 border border-purple-100 flex flex-col md:flex-row md:items-center md:justify-between gap-4 card-hover">
+                    <div>
+                        <div class="text-xl font-semibold text-white mb-2">📚 Readings Catalog</div>
+                        <div class="text-white/80 text-sm">Browse and filter all astrology readings with detailed descriptions and pricing.</div>
+                        <div class="mt-2 text-purple-300 text-xs">
+                            Features: 6 reading types, Filter options, Package deals, Pricing information
+                        </div>
+                    </div>
+                    <a href="catalog.html" class="mt-4 md:mt-0 bg-gradient-to-r from-purple-500 to-pink-500 text-white px-6 py-2 rounded-full font-medium hover:from-purple-600 hover:to-pink-600 transition-all text-center">
+                        Go to Catalog
+                    </a>
+                </div>
+
+                <!-- Loyalty Page -->
+                <div class="bg-white/10 backdrop-blur-md rounded-xl p-6 border border-purple-100 flex flex-col md:flex-row md:items-center md:justify-between gap-4 card-hover">
+                    <div>
+                        <div class="text-xl font-semibold text-white mb-2">🎯 Loyalty Dashboard</div>
+                        <div class="text-white/80 text-sm">View points, track progress, and redeem rewards from your loyalty program.</div>
+                        <div class="mt-2 text-purple-300 text-xs">
+                            Features: Points overview, Progress tracking, Available rewards, How to earn points
+                        </div>
+                    </div>
+                    <a href="loyalty.html" class="mt-4 md:mt-0 bg-gradient-to-r from-purple-500 to-pink-500 text-white px-6 py-2 rounded-full font-medium hover:from-purple-600 hover:to-pink-600 transition-all text-center">
+                        Go to Loyalty
+                    </a>
+                </div>
+
+                <!-- Referral Page -->
+                <div class="bg-white/10 backdrop-blur-md rounded-xl p-6 border border-purple-100 flex flex-col md:flex-row md:items-center md:justify-between gap-4 card-hover">
+                    <div>
+                        <div class="text-xl font-semibold text-white mb-2">🔗 Referral Program</div>
+                        <div class="text-white/80 text-sm">Share your referral link, track referrals, and earn points for successful conversions.</div>
+                        <div class="mt-2 text-purple-300 text-xs">
+                            Features: Referral link, Sharing options, Referral history, Reward system
+                        </div>
+                    </div>
+                    <a href="referral.html" class="mt-4 md:mt-0 bg-gradient-to-r from-purple-500 to-pink-500 text-white px-6 py-2 rounded-full font-medium hover:from-purple-600 hover:to-pink-600 transition-all text-center">
+                        Go to Referral
+                    </a>
+                </div>
+
+                <!-- Account Page -->
+                <div class="bg-white/10 backdrop-blur-md rounded-xl p-6 border border-purple-100 flex flex-col md:flex-row md:items-center md:justify-between gap-4 card-hover">
+                    <div>
+                        <div class="text-xl font-semibold text-white mb-2">👤 My Account</div>
+                        <div class="text-white/80 text-sm">Manage profile, view orders, upcoming readings, and account settings.</div>
+                        <div class="mt-2 text-purple-300 text-xs">
+                            Features: Profile management, Order history, Upcoming readings, Account settings
+                        </div>
+                    </div>
+                    <a href="account.html" class="mt-4 md:mt-0 bg-gradient-to-r from-purple-500 to-pink-500 text-white px-6 py-2 rounded-full font-medium hover:from-purple-600 hover:to-pink-600 transition-all text-center">
+                        Go to Account
+                    </a>
+                </div>
+            </div>
+
+            <!-- Quick Navigation -->
+            <div class="mt-12 bg-gradient-to-r from-purple-500/20 to-pink-500/20 backdrop-blur-md rounded-xl p-8 border border-purple-300/30">
+                <h2 class="text-2xl font-bold text-white text-center mb-6">Quick Navigation</h2>
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+                    <a href="index.html" class="bg-white/20 text-white p-4 rounded-lg text-center hover:bg-white/30 transition-all">
+                        <div class="text-2xl mb-2">🏠</div>
+                        <div class="font-semibold">Home</div>
+                    </a>
+                    <a href="catalog.html" class="bg-white/20 text-white p-4 rounded-lg text-center hover:bg-white/30 transition-all">
+                        <div class="text-2xl mb-2">📚</div>
+                        <div class="font-semibold">Catalog</div>
+                    </a>
+                    <a href="loyalty.html" class="bg-white/20 text-white p-4 rounded-lg text-center hover:bg-white/30 transition-all">
+                        <div class="text-2xl mb-2">🎯</div>
+                        <div class="font-semibold">Loyalty</div>
+                    </a>
+                    <a href="referral.html" class="bg-white/20 text-white p-4 rounded-lg text-center hover:bg-white/30 transition-all">
+                        <div class="text-2xl mb-2">🔗</div>
+                        <div class="font-semibold">Referral</div>
+                    </a>
+                    <a href="account.html" class="bg-white/20 text-white p-4 rounded-lg text-center hover:bg-white/30 transition-all">
+                        <div class="text-2xl mb-2">👤</div>
+                        <div class="font-semibold">Account</div>
+                    </a>
+                    <div class="bg-white/20 text-white p-4 rounded-lg text-center">
+                        <div class="text-2xl mb-2">📋</div>
+                        <div class="font-semibold">All Pages</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- App Features Overview -->
+            <div class="mt-12 bg-white/10 backdrop-blur-md rounded-xl p-8">
+                <h2 class="text-2xl font-bold text-white text-center mb-6">App Features Overview</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="text-xl font-semibold text-white mb-4">🎨 Design & UI</h3>
+                        <ul class="space-y-2 text-white/80 text-sm">
+                            <li>• Responsive design for all devices</li>
+                            <li>• Beautiful cosmic gradient backgrounds</li>
+                            <li>• Glassmorphism design elements</li>
+                            <li>• Smooth hover animations</li>
+                            <li>• Professional color scheme</li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-xl font-semibold text-white mb-4">⚡ Functionality</h3>
+                        <ul class="space-y-2 text-white/80 text-sm">
+                            <li>• Complete page navigation</li>
+                            <li>• Interactive elements</li>
+                            <li>• Form inputs and settings</li>
+                            <li>• Responsive tables</li>
+                            <li>• Social sharing features</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Deployment Info -->
+            <div class="mt-12 bg-gradient-to-r from-green-500/20 to-emerald-500/20 backdrop-blur-md rounded-xl p-8 border border-green-300/30">
+                <h2 class="text-2xl font-bold text-white text-center mb-6">🚀 Ready for Deployment</h2>
+                <p class="text-white/80 text-center mb-6">
+                    This folder contains all the HTML files needed to deploy your astrology app. 
+                    Simply drag and drop the entire <code class="bg-white/20 px-2 py-1 rounded">astrology-app-live</code> folder to any hosting service.
+                </p>
+                <div class="text-center">
+                    <div class="bg-green-500 text-white px-6 py-3 rounded-lg inline-block">
+                        <span class="font-semibold">All pages are fully functional and ready to go live!</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Sticky CTA Button -->
+    <div class="fixed bottom-6 right-6 z-50">
+        <button class="bg-gradient-to-r from-purple-500 to-pink-500 text-white px-6 py-3 rounded-full shadow-lg hover:from-purple-600 hover:to-pink-600 transition-all">
+            Get Reading Now
+        </button>
+    </div>
+</body>
+</html> 
