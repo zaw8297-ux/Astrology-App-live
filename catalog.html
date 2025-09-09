@@ -40,9 +40,9 @@
                 </nav>
                 
                 <div class="flex items-center space-x-4">
-                    <button class="bg-gradient-to-r from-purple-500 to-pink-500 text-white px-6 py-2 rounded-lg hover:from-purple-600 hover:to-pink-600 transition-all duration-200 font-medium">
+                    <a href="catalog.html" class="bg-gradient-to-r from-purple-500 to-pink-500 text-white px-6 py-2 rounded-lg hover:from-purple-600 hover:to-pink-600 transition-all duration-200 font-medium">
                         Get Started
-                    </button>
+                    </a>
                 </div>
             </div>
         </div>
@@ -55,17 +55,17 @@
             
             <!-- Filter Options -->
             <div class="flex flex-wrap justify-center gap-4 mb-12">
-                <button class="bg-white/20 text-white px-4 py-2 rounded-lg hover:bg-white/30 transition-colors">All Readings</button>
-                <button class="bg-white/10 text-white px-4 py-2 rounded-lg hover:bg-white/20 transition-colors">Birth Charts</button>
-                <button class="bg-white/10 text-white px-4 py-2 rounded-lg hover:bg-white/20 transition-colors">Love & Relationships</button>
-                <button class="bg-white/10 text-white px-4 py-2 rounded-lg hover:bg-white/20 transition-colors">Career & Life Path</button>
-                <button class="bg-white/10 text-white px-4 py-2 rounded-lg hover:bg-white/20 transition-colors">Specialized</button>
+                <button onclick="filterReadings('all')" id="filter-all" class="bg-white/20 text-white px-4 py-2 rounded-lg hover:bg-white/30 transition-colors">All Readings</button>
+                <button onclick="filterReadings('birth-charts')" id="filter-birth-charts" class="bg-white/10 text-white px-4 py-2 rounded-lg hover:bg-white/20 transition-colors">Birth Charts</button>
+                <button onclick="filterReadings('love')" id="filter-love" class="bg-white/10 text-white px-4 py-2 rounded-lg hover:bg-white/20 transition-colors">Love & Relationships</button>
+                <button onclick="filterReadings('career')" id="filter-career" class="bg-white/10 text-white px-4 py-2 rounded-lg hover:bg-white/20 transition-colors">Career & Life Path</button>
+                <button onclick="filterReadings('specialized')" id="filter-specialized" class="bg-white/10 text-white px-4 py-2 rounded-lg hover:bg-white/20 transition-colors">Specialized</button>
             </div>
 
             <!-- Reading Cards Grid -->
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 <!-- Birth Chart Analysis -->
-                <div class="bg-white/10 backdrop-blur-md rounded-xl p-6 card-hover">
+                <div class="bg-white/10 backdrop-blur-md rounded-xl p-6 card-hover reading-card" data-category="birth-charts">
                     <div class="text-4xl mb-4">🔮</div>
                     <h3 class="text-xl font-semibold text-white mb-2">Birth Chart Analysis</h3>
                     <p class="text-white/80 mb-4">Comprehensive analysis of your natal chart revealing your core personality and life path.</p>
@@ -73,13 +73,13 @@
                         <div class="text-2xl font-bold text-white">$99</div>
                         <span class="bg-green-500 text-white px-2 py-1 rounded text-sm">Popular</span>
                     </div>
-                    <button class="w-full bg-gradient-to-r from-purple-500 to-pink-500 text-white py-2 rounded-lg hover:from-purple-600 hover:to-pink-600 transition-all">
+                    <a href="account.html" class="w-full bg-gradient-to-r from-purple-500 to-pink-500 text-white py-2 rounded-lg hover:from-purple-600 hover:to-pink-600 transition-all text-center block">
                         Book Now
-                    </button>
+                    </a>
                 </div>
 
                 <!-- Love & Compatibility -->
-                <div class="bg-white/10 backdrop-blur-md rounded-xl p-6 card-hover">
+                <div class="bg-white/10 backdrop-blur-md rounded-xl p-6 card-hover reading-card" data-category="love">
                     <div class="text-4xl mb-4">💕</div>
                     <h3 class="text-xl font-semibold text-white mb-2">Love & Compatibility</h3>
                     <p class="text-white/80 mb-4">Discover your romantic compatibility and relationship potential with detailed insights.</p>
@@ -87,13 +87,13 @@
                         <div class="text-2xl font-bold text-white">$79</div>
                         <span class="bg-blue-500 text-white px-2 py-1 rounded text-sm">Best Seller</span>
                     </div>
-                    <button class="w-full bg-gradient-to-r from-purple-500 to-pink-500 text-white py-2 rounded-lg hover:from-purple-600 hover:to-pink-600 transition-all">
+                    <a href="account.html" class="w-full bg-gradient-to-r from-purple-500 to-pink-500 text-white py-2 rounded-lg hover:from-purple-600 hover:to-pink-600 transition-all text-center block">
                         Book Now
-                    </button>
+                    </a>
                 </div>
 
                 <!-- Career Guidance -->
-                <div class="bg-white/10 backdrop-blur-md rounded-xl p-6 card-hover">
+                <div class="bg-white/10 backdrop-blur-md rounded-xl p-6 card-hover reading-card" data-category="career">
                     <div class="text-4xl mb-4">🚀</div>
                     <h3 class="text-xl font-semibold text-white mb-2">Career Guidance</h3>
                     <p class="text-white/80 mb-4">Navigate your professional path with astrological insights into your career potential.</p>
@@ -101,13 +101,13 @@
                         <div class="text-2xl font-bold text-white">$89</div>
                         <span class="bg-purple-500 text-white px-2 py-1 rounded text-sm">New</span>
                     </div>
-                    <button class="w-full bg-gradient-to-r from-purple-500 to-pink-500 text-white py-2 rounded-lg hover:from-purple-600 hover:to-pink-600 transition-all">
+                    <a href="account.html" class="w-full bg-gradient-to-r from-purple-500 to-pink-500 text-white py-2 rounded-lg hover:from-purple-600 hover:to-pink-600 transition-all text-center block">
                         Book Now
-                    </button>
+                    </a>
                 </div>
 
                 <!-- Relationship Synastry -->
-                <div class="bg-white/10 backdrop-blur-md rounded-xl p-6 card-hover">
+                <div class="bg-white/10 backdrop-blur-md rounded-xl p-6 card-hover reading-card" data-category="love">
                     <div class="text-4xl mb-4">💑</div>
                     <h3 class="text-xl font-semibold text-white mb-2">Relationship Synastry</h3>
                     <p class="text-white/80 mb-4">Deep dive into relationship compatibility using advanced synastry techniques.</p>
@@ -115,13 +115,13 @@
                         <div class="text-2xl font-bold text-white">$129</div>
                         <span class="bg-orange-500 text-white px-2 py-1 rounded text-sm">Advanced</span>
                     </div>
-                    <button class="w-full bg-gradient-to-r from-purple-500 to-pink-500 text-white py-2 rounded-lg hover:from-purple-600 hover:to-pink-600 transition-all">
+                    <a href="account.html" class="w-full bg-gradient-to-r from-purple-500 to-pink-500 text-white py-2 rounded-lg hover:from-purple-600 hover:to-pink-600 transition-all text-center block">
                         Book Now
-                    </button>
+                    </a>
                 </div>
 
                 <!-- Life Path Reading -->
-                <div class="bg-white/10 backdrop-blur-md rounded-xl p-6 card-hover">
+                <div class="bg-white/10 backdrop-blur-md rounded-xl p-6 card-hover reading-card" data-category="career">
                     <div class="text-4xl mb-4">🛤️</div>
                     <h3 class="text-xl font-semibold text-white mb-2">Life Path Reading</h3>
                     <p class="text-white/80 mb-4">Discover your soul's purpose and the major themes of your life journey.</p>
@@ -129,13 +129,13 @@
                         <div class="text-2xl font-bold text-white">$149</div>
                         <span class="bg-red-500 text-white px-2 py-1 rounded text-sm">Premium</span>
                     </div>
-                    <button class="w-full bg-gradient-to-r from-purple-500 to-pink-500 text-white py-2 rounded-lg hover:from-purple-600 hover:to-pink-600 transition-all">
+                    <a href="account.html" class="w-full bg-gradient-to-r from-purple-500 to-pink-500 text-white py-2 rounded-lg hover:from-purple-600 hover:to-pink-600 transition-all text-center block">
                         Book Now
-                    </button>
+                    </a>
                 </div>
 
                 <!-- Transit Reading -->
-                <div class="bg-white/10 backdrop-blur-md rounded-xl p-6 card-hover">
+                <div class="bg-white/10 backdrop-blur-md rounded-xl p-6 card-hover reading-card" data-category="specialized">
                     <div class="text-4xl mb-4">⭐</div>
                     <h3 class="text-xl font-semibold text-white mb-2">Transit Reading</h3>
                     <p class="text-white/80 mb-4">Understand current planetary influences and timing for important decisions.</p>
@@ -143,9 +143,9 @@
                         <div class="text-2xl font-bold text-white">$69</div>
                         <span class="bg-green-500 text-white px-2 py-1 rounded text-sm">Quick</span>
                     </div>
-                    <button class="w-full bg-gradient-to-r from-purple-500 to-pink-500 text-white py-2 rounded-lg hover:from-purple-600 hover:to-pink-600 transition-all">
+                    <a href="account.html" class="w-full bg-gradient-to-r from-purple-500 to-pink-500 text-white py-2 rounded-lg hover:from-purple-600 hover:to-pink-600 transition-all text-center block">
                         Book Now
-                    </button>
+                    </a>
                 </div>
             </div>
 
@@ -162,9 +162,9 @@
                             <li>• Basic Life Path Reading</li>
                             <li>• 30-minute consultation</li>
                         </ul>
-                        <button class="w-full bg-gradient-to-r from-purple-500 to-pink-500 text-white py-3 rounded-lg hover:from-purple-600 hover:to-pink-600 transition-all">
+                        <a href="account.html" class="w-full bg-gradient-to-r from-purple-500 to-pink-500 text-white py-3 rounded-lg hover:from-purple-600 hover:to-pink-600 transition-all text-center block">
                             Get Starter Package
-                        </button>
+                        </a>
                     </div>
 
                     <div class="bg-gradient-to-r from-pink-500/20 to-purple-500/20 backdrop-blur-md rounded-xl p-8 border border-pink-300/30">
@@ -177,9 +177,9 @@
                             <li>• Priority support</li>
                             <li>• Follow-up session</li>
                         </ul>
-                        <button class="w-full bg-gradient-to-r from-pink-500 to-purple-500 text-white py-3 rounded-lg hover:from-pink-600 hover:to-purple-600 transition-all">
+                        <a href="account.html" class="w-full bg-gradient-to-r from-pink-500 to-purple-500 text-white py-3 rounded-lg hover:from-pink-600 hover:to-purple-600 transition-all text-center block">
                             Get Complete Package
-                        </button>
+                        </a>
                     </div>
                 </div>
             </div>
@@ -188,9 +188,48 @@
 
     <!-- Sticky CTA Button -->
     <div class="fixed bottom-6 right-6 z-50">
-        <button class="bg-gradient-to-r from-purple-500 to-pink-500 text-white px-6 py-3 rounded-full shadow-lg hover:from-purple-600 hover:to-pink-600 transition-all">
+        <a href="account.html" class="bg-gradient-to-r from-purple-500 to-pink-500 text-white px-6 py-3 rounded-full shadow-lg hover:from-purple-600 hover:to-pink-600 transition-all block">
             Get Reading Now
-        </button>
+        </a>
     </div>
+
+    <script>
+        function filterReadings(category) {
+            // Get all reading cards
+            const cards = document.querySelectorAll('.reading-card');
+            const filterButtons = document.querySelectorAll('[id^="filter-"]');
+            
+            // Reset all button styles
+            filterButtons.forEach(button => {
+                button.className = 'bg-white/10 text-white px-4 py-2 rounded-lg hover:bg-white/20 transition-colors';
+            });
+            
+            // Highlight active filter button
+            const activeButton = document.getElementById('filter-' + category);
+            if (activeButton) {
+                activeButton.className = 'bg-white/20 text-white px-4 py-2 rounded-lg hover:bg-white/30 transition-colors';
+            }
+            
+            // Show/hide cards based on filter
+            cards.forEach(card => {
+                if (category === 'all' || card.getAttribute('data-category') === category) {
+                    card.style.display = 'block';
+                    card.style.opacity = '1';
+                } else {
+                    card.style.display = 'none';
+                    card.style.opacity = '0';
+                }
+            });
+            
+            // Add a subtle animation
+            setTimeout(() => {
+                cards.forEach(card => {
+                    if (card.style.display !== 'none') {
+                        card.style.transform = 'translateY(0)';
+                    }
+                });
+            }, 50);
+        }
+    </script>
 </body>
 </html> 
