@@ -1,0 +1,40 @@
+{
+  "name": "astro-readings-optimized",
+  "version": "1.0.0",
+  "description": "Optimized AstroReadings application with performance enhancements",
+  "scripts": {
+    "build": "node build.js",
+    "minify": "npm run minify:html && npm run minify:css && npm run minify:js",
+    "minify:html": "html-minifier-terser --input-dir . --output-dir dist --file-ext html --collapse-whitespace --remove-comments --remove-optional-tags --remove-redundant-attributes --remove-script-type-attributes --remove-tag-whitespace --use-short-doctype --minify-css true --minify-js true",
+    "minify:css": "cleancss -o dist/styles.min.css styles.css && cleancss -o dist/tailwind.min.css tailwind.min.css",
+    "minify:js": "terser performance.js -o dist/performance.min.js -c -m",
+    "analyze": "bundlesize",
+    "lighthouse": "lighthouse http://localhost:3000 --output json --output html --output-path ./reports/",
+    "serve": "python3 -m http.server 3000",
+    "test:performance": "npm run serve & sleep 2 && npm run lighthouse && kill %1"
+  },
+  "devDependencies": {
+    "html-minifier-terser": "^7.2.0",
+    "clean-css-cli": "^5.6.2",
+    "terser": "^5.19.4",
+    "bundlesize": "^0.18.1",
+    "lighthouse": "^11.4.0"
+  },
+  "bundlesize": [
+    {
+      "path": "./dist/*.html",
+      "maxSize": "50 kB"
+    },
+    {
+      "path": "./dist/*.css",
+      "maxSize": "100 kB"
+    },
+    {
+      "path": "./dist/*.js",
+      "maxSize": "25 kB"
+    }
+  ],
+  "keywords": ["astrology", "performance", "optimization", "html"],
+  "author": "AstroReadings Team",
+  "license": "MIT"
+}

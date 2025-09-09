@@ -1,0 +1,75 @@
+/* Optimized icon styles to replace emojis */
+.icon {
+    width: 1.5rem;
+    height: 1.5rem;
+    display: inline-block;
+    vertical-align: middle;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.icon-lg {
+    width: 2rem;
+    height: 2rem;
+}
+
+.icon-xl {
+    width: 3rem;
+    height: 3rem;
+}
+
+.icon-2xl {
+    width: 4rem;
+    height: 4rem;
+}
+
+/* Specific icon colors */
+.icon-primary {
+    color: #8b5cf6;
+}
+
+.icon-secondary {
+    color: #ec4899;
+}
+
+.icon-success {
+    color: #10b981;
+}
+
+.icon-warning {
+    color: #f59e0b;
+}
+
+.icon-info {
+    color: #3b82f6;
+}
+
+/* Animation for interactive icons */
+.icon-hover {
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.icon-hover:hover {
+    transform: scale(1.1);
+    color: #8b5cf6;
+}
+
+/* Loading spinner for dynamic icons */
+@keyframes icon-spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+.icon-spin {
+    animation: icon-spin 1s linear infinite;
+}
+
+/* Optimize for different screen densities */
+@media (min-resolution: 2dppx) {
+    .icon {
+        stroke-width: 1.5;
+    }
+}

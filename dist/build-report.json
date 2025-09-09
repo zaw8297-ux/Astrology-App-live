@@ -1,0 +1,38 @@
+{
+  "timestamp": "2025-09-09T15:39:57.948Z",
+  "files": {
+    "index.html": {
+      "size": "6.72 KB",
+      "bytes": 6884
+    },
+    "catalog.html": {
+      "size": "8.59 KB",
+      "bytes": 8792
+    },
+    "account.html": {
+      "size": "12.09 KB",
+      "bytes": 12380
+    },
+    "loyalty.html": {
+      "size": "9.24 KB",
+      "bytes": 9459
+    },
+    "referral.html": {
+      "size": "10.86 KB",
+      "bytes": 11118
+    },
+    "all-pages.html": {
+      "size": "9.05 KB",
+      "bytes": 9263
+    },
+    "styles.min.css": {
+      "size": "1.21 KB",
+      "bytes": 1236
+    },
+    "performance.min.js": {
+      "size": "3.16 KB",
+      "bytes": 3233
+    }
+  },
+  "totalSize": "60.90 KB"
+}
